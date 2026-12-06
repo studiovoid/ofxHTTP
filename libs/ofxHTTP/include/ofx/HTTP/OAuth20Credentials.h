@@ -10,7 +10,11 @@
 
 #include <string>
 #include "ofConstants.h"
+#if __has_include(<nlohmann/json.hpp>)
+#include <nlohmann/json.hpp>
+#else
 #include "json.hpp"
+#endif
 
 
 namespace ofx {
