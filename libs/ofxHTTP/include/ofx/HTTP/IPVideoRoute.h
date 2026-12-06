@@ -17,6 +17,7 @@
 #endif
 
 
+#include <deque>
 #include <algorithm>
 #include "ofImage.h"
 #include "ofPixels.h"

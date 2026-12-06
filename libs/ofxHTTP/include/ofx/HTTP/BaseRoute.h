@@ -13,6 +13,7 @@
 
 
 #include <set>
+#include <queue>
 #include <string>
 
 #include "Poco/RegularExpression.h"
